@@ -1,0 +1,5 @@
+device_names.json
+device_meta.json
+wifi_history.csv
+__pycache__/
+*.pyc
