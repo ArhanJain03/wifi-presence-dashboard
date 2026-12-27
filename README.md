@@ -16,5 +16,5 @@ A lightweight, **zero-dependency** local network monitor built with the Python s
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/wifi-presence-dashboard.git
+   git clone [https://github.com/ArhanJain03/wifi-presence-dashboard.git](https://github.com/ArhanJain03/wifi-presence-dashboard.git)
    cd wifi-presence-dashboard
